@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qiita限定共有投稿"
+  short_description: "Qiita記事の下書きを、機密のレビューのあと限定共有で投稿"
+  default_prompt: "$qiita-private-post を使い、指定したmdをQiitaに限定共有で投稿してください。投稿の前に機密情報のレビューをし、見つかったら中止してください。タイトル・タグ・レビュー結果を示して、私の了承を得てから投稿してください。"
