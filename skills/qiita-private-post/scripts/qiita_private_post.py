@@ -1,6 +1,6 @@
 """Qiita 記事の下書き（md）を1本、Qiita に限定共有で投稿する。
 
-使い方（Python 3.9 以上。標準ライブラリだけで動く。python3 でも uv run でもよい）:
+使い方（Python 3.14 以上。標準ライブラリだけで動く。python3 でも uv run でもよい）:
 
     python3 qiita_private_post.py check <md>
     python3 qiita_private_post.py post  <md> --yes

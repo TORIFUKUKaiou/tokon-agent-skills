@@ -20,7 +20,7 @@ description: "Qiita 記事の下書き（md）を1本、投稿前のレビュー
 
   入ったかどうかは、値を出さずに `security find-generic-password -s qiita-token >/dev/null && echo ok` で確かめられる。
 - 実行するエージェントは、トークンの値を読まない、出力しない、ファイルやチャットに書かない。トークンを扱うのはスクリプトだけ。
-- スクリプトは Python 3.9 以上の標準ライブラリだけで動く。`python3` でも `uv run` でもよい。
+- スクリプトは Python 3.14 以上の標準ライブラリだけで動く。`python3` でも `uv run` でもよい。
 
 ## 守ること
 
